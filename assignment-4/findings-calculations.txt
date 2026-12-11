@@ -1,0 +1,57 @@
+School before 09:00: 30 visits, mean 30.65333 %
+School 09:00 to before 15:00: 55 visits, mean 4.718182 %
+Daytime school visits with no accessible spaces: 26 
+
+School dates with both periods: 26 
+Lower daytime: 21 Same: 2 Higher: 3 
+Mean within-date change: -28.41699 percentage points
+
+Gym dates with at least two visits from 15:00 onward: 24 
+Increases: 20 Unchanged: 1 Decreases: 3 
+Mean first-to-last change: 18.02083 percentage points
+         Date FirstTime LastTime First Last
+7  2026-10-08     16:35    18:10  47.1 44.1
+9  2026-10-10     17:15    18:20  79.4 79.4
+12 2026-10-15     15:05    16:40  64.7 26.5
+23 2026-11-05     16:20    17:30  58.8 14.7
+
+Daytime comparison restricted to dates with both lots:
+        Date Location Available
+1 2026-09-29      Gym 73.500000
+2 2026-10-02      Gym 58.850000
+3 2026-10-06      Gym 75.000000
+4 2026-10-13      Gym 63.200000
+5 2026-09-29   School  1.100000
+6 2026-10-02   School  4.400000
+7 2026-10-06   School  2.233333
+8 2026-10-13   School  2.200000
+  Location Available
+1      Gym         8
+2   School         7
+
+All daytime visits by lot (unequal sampling):
+  Location Available
+1      Gym 67.637500
+2   School  4.718182
+  Location Available
+1      Gym         8
+2   School        55
+
+Temperature groups:
+  Location          Band Available
+1      Gym 70F and above  59.20667
+2   School 70F and above  19.42500
+3      Gym     Below 70F  58.40698
+4   School     Below 70F  15.43196
+  Location          Band Available
+1      Gym 70F and above        15
+2   School 70F and above         4
+3      Gym     Below 70F        43
+4   School     Below 70F        97
+
+School warm-weather observations:
+         Date  Time Accessible Temperature Available
+19 2026-10-01 16:45          9          70      20.0
+58 2026-10-13 08:50          1          74       2.2
+59 2026-10-13 12:30          1          70       2.2
+95 2026-10-22 18:44         24          72      53.3
